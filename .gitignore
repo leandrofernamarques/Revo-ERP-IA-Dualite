@@ -1,12 +1,64 @@
-node_modules
-.env
+# --- SO / Editor ---
 .DS_Store
-.next
-out
-.vercel
-.netlify
-.idea
-.vscode
-coverage
-dist
-yarn-error.log
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# --- Node / Geral ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+*.log
+*.tsbuildinfo
+.eslintcache
+
+# --- Env / Segredos ---
+.env
+.env.local
+.env.*.local
+*.env.local
+*.env.*.local
+
+# --- Build / Caches (Vite & Next) ---
+dist/
+.vite/
+.next/
+out/
+.turbo/
+coverage/
+.nyc_output/
+
+# --- Frameworks & Plataformas ---
+.vercel/
+.netlify/
+
+# --- Testes ---
+playwright-report/
+test-results/
+.playwright/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# --- Supabase (manter migrations no Git) ---
+supabase/.temp/
+supabase/.branches/
+
+# --- DBs locais temporários ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Outros artefatos comuns ---
+*.tgz
+*.zip
+*.tar
