@@ -1,0 +1,12 @@
+node_modules
+.env
+.DS_Store
+.next
+out
+.vercel
+.netlify
+.idea
+.vscode
+coverage
+dist
+yarn-error.log
